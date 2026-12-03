@@ -1,0 +1,10 @@
+python-dotenv
+pandas
+numpy
+pydantic
+pydantic-settings
+requests
+beautifulsoup4
+pypdf
+sqlalchemy
+psycopg[binary]

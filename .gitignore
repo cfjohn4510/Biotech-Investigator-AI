@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local datasets
+data/raw/
+data/processed/
+data/chroma/
+
+# Model artifacts
+models/*
+!models/.gitkeep
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Development tools
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+
+# Logs
+*.log
